@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Dhun · Play, pause and skip YouTube Music from the Windows taskbar</title>
+  <meta name="description" content="Dhun opens YouTube Music in its own window and puts previous, play and next on its taskbar thumbnail. Free, and it collects nothing.">
+  <meta name="theme-color" content="#f4f2ec">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dhun · Play, pause and skip from the taskbar">
+  <meta property="og:description" content="YouTube Music in its own window, with previous, play and next on the Windows taskbar. Free, and it collects nothing.">
+  <meta property="og:image" content="https://dhun-beta.vercel.app/assets/card.png">
+  <meta property="og:url" content="https://dhun-beta.vercel.app/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./" aria-label="Dhun, home">
+      <img src="assets/app.png" alt="" width="26" height="26">
+      <span>Dhun</span>
+    </a>
+    <nav aria-label="Page">
+      <a href="#taskbar">How it works</a>
+      <a href="#questions">Questions</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="pitch">
+        <h1 id="hero-title">Play, pause and skip from the&nbsp;taskbar.</h1>
+        <p class="sub">Dhun opens YouTube Music in its own window, and puts previous, play and next on its taskbar thumbnail. Point, click, and get back to work.</p>
+        <div class="get">
+          <span class="button soon">Download coming soon</span>
+          <p class="meta">Free<br>For Windows 10 and 11</p>
+        </div>
+      </div>
+      <figure class="mark">
+        <div class="ink" aria-hidden="true">
+          <img class="sa" src="assets/sa.webp" width="900" height="801" alt="">
+          <span class="dot"></span>
+        </div>
+        <figcaption><span lang="hi">धुन</span> <i>dhun</i>, a tune. <span lang="hi">सा</span> <i>sa</i>, the first note of the Indian scale, where every tune begins.</figcaption>
+      </figure>
+    </section>
+
+    <section class="taskbar" id="taskbar" aria-labelledby="taskbar-title">
+      <div class="words">
+        <h2 id="taskbar-title">Right where your mouse already is</h2>
+        <p>Minimise Dhun and point at its icon. Three buttons wait under the thumbnail, and the middle one always matches the music.</p>
+        <p class="aside">These buttons work. They play a few notes of a raga, made in your browser. Turn your sound on.</p>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="flyout" role="group" aria-label="Dhun's taskbar thumbnail">
+          <div class="flyout-title">
+            <img src="assets/app.png" alt="" width="16" height="16">
+            <span>Dhun</span>
+          </div>
+          <div class="mini" aria-hidden="true">
+            <div class="mini-shelf"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="mini-player">
+              <span class="mini-art"><img src="assets/sa.webp" alt="" width="900" height="801"><span class="dot"></span></span>
+              <span class="mini-text"><b id="song">Yaman</b><span id="mood">evening raga</span></span>
+              <span class="mini-bar"><span id="progress"></span></span>
+            </div>
+          </div>
+          <div class="thumbar">
+            <button type="button" id="previous" title="Previous" aria-label="Previous">
+              <img src="assets/previous-16.png" srcset="assets/previous-16.png 1x, assets/previous-32.png 2x" alt="" width="16" height="16">
+            </button>
+            <button type="button" id="playPause" title="Play" aria-label="Play">
+              <img id="playPauseIcon" src="assets/play-16.png" srcset="assets/play-16.png 1x, assets/play-32.png 2x" alt="" width="16" height="16">
+            </button>
+            <button type="button" id="next" title="Next" aria-label="Next">
+              <img src="assets/next-16.png" srcset="assets/next-16.png 1x, assets/next-32.png 2x" alt="" width="16" height="16">
+            </button>
+          </div>
+        </div>
+        <div class="bar" aria-hidden="true">
+          <span class="slot search"></span>
+          <span class="slot"><i class="glyph folder"></i></span>
+          <span class="slot"><i class="glyph globe"></i></span>
+          <span class="slot dhun"><img src="assets/app.png" alt="" width="24" height="24"><i class="running"></i></span>
+          <span class="slot"><i class="glyph doc"></i></span>
+          <span class="slot"><i class="glyph mail"></i></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" aria-labelledby="why-title">
+      <h2 id="why-title">Why it exists</h2>
+      <div class="letter">
+        <p>I listen to YouTube Music while I work. Skipping a song meant hunting for the right browser tab, and my work apps already use most keyboard shortcuts. I wanted three buttons on the taskbar, and nothing else.</p>
+        <p>So that's all Dhun is.</p>
+        <p class="sign">Saloni</p>
+      </div>
+    </section>
+
+    <section class="vows" aria-labelledby="vows-title">
+      <h2 id="vows-title">What it will never do</h2>
+      <p class="list">Block ads. Download music. Track you. Take your keyboard shortcuts or media keys. Send notifications. Start with Windows.</p>
+      <p class="small">You sign in on Google's own page, and Dhun's code never touches it.</p>
+    </section>
+
+    <section class="questions" id="questions" aria-labelledby="questions-title">
+      <h2 id="questions-title">Questions</h2>
+      <div class="qa">
+        <div>
+          <h3>Do I need YouTube Music Premium?</h3>
+          <p>No. Dhun shows YouTube Music just as your browser would, with or without Premium.</p>
+        </div>
+        <div>
+          <h3>Is it made by Google or YouTube?</h3>
+          <p>No. Dhun is a small, independent project.</p>
+        </div>
+        <div>
+          <h3>Why does Windows warn me when I open it?</h3>
+          <p>Dhun isn't code-signed yet, so Windows doesn't know it. Choose <em>More info</em>, then <em>Run anyway</em>. You'll see this once.</p>
+        </div>
+        <div>
+          <h3>How do I install it?</h3>
+          <p>Unzip the download and open <em>Dhun.exe</em>. Keep the files together in their folder. To keep Dhun handy, right-click its taskbar icon and pin it.</p>
+        </div>
+        <div>
+          <h3>Mac or Linux?</h3>
+          <p>Not yet. Dhun is made for the Windows taskbar.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="end" aria-label="Download">
+      <span class="button soon">Download coming soon</span>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dhun is free. Made by <a href="https://github.com/saloninahak">Saloni</a>.</p>
+    <p>YouTube and YouTube Music are trademarks of Google LLC. Dhun is not made by, endorsed by or connected to Google.</p>
+  </footer>
+</body>
+</html>

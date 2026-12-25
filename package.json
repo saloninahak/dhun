@@ -1,0 +1,17 @@
+{
+  "name": "dhun",
+  "productName": "Dhun",
+  "version": "1.0.0",
+  "description": "YouTube Music in its own window, with taskbar buttons.",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "icons": "electron tools/make-icons.js",
+    "package": "node tools/package.mjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "45.8.2"
+  }
+}

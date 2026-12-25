@@ -1,0 +1,7 @@
+node_modules/
+out/
+.vercel/
+
+# Kept private: the working plan and the original logo file.
+PLAN.md
+Dhun_Logo.png
