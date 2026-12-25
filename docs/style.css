@@ -110,10 +110,6 @@ h1 {
 }
 .button:hover { background: #000; text-decoration: none; }
 
-/* Until the first release is out: a quiet outline, not a link. */
-.button.soon { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); cursor: default; }
-.button.soon:hover { background: transparent; }
-
 .meta { font-size: 0.85rem; line-height: 1.45; color: var(--ink-3); }
 
 .mark { margin: 0; }

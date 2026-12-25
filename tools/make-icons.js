@@ -270,7 +270,7 @@ async function drawCard(ink) {
   g.fillText('Windows taskbar', tx, 410);
   g.fillStyle = '#8a8478';
   g.font = '28px "Segoe UI", system-ui, sans-serif';
-  g.fillText('Free  ·  Windows 10 and 11', tx, 480);
+  g.fillText('Free  ·  Open source  ·  Windows 10 and 11', tx, 480);
   return canvas.toDataURL('image/png');
 }
 
